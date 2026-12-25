@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /workspace
 
-Sitemap: https://vetta.site/sitemap.xml
+Sitemap: https://vetta.website/sitemap.xml

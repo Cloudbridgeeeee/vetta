@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Vetta.
 - Founder: Ifeoma Nnadi (Founder & CEO)
 - Co-founder: Zainab Lawal (Co-founder & CTO)
 - Co-founder: Babajide Oladipo (Co-founder, Fraud & Risk)
-- Contact: ifeoma@vetta.site
+- Contact: ifeoma@vetta.website
 - Business model: Per-verification API pricing with volume discounts
 
 ## Stack
